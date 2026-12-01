@@ -3,13 +3,13 @@
   "data_to": "2026-09",
   "signals_from": "1993-01",
   "counties": 3136,
-  "valid": 2821,
+  "valid": 2822,
   "excluded": 313,
-  "signals": 27974,
-  "real": 9977,
+  "signals": 27978,
+  "real": 9982,
   "precision": 36,
   "raw_precision": 29,
-  "caught_all": 2443,
+  "caught_all": 2444,
   "bellwethers": 22,
   "bw_lead": -2.5,
   "gw_counties": 21,
@@ -100,17 +100,17 @@
     },
     {
       "bin": "on time",
-      "counties": 790,
+      "counties": 789,
       "prec": 44
     },
     {
       "bin": "early",
-      "counties": 526,
+      "counties": 527,
       "prec": 41
     },
     {
       "bin": "very early",
-      "counties": 340,
+      "counties": 341,
       "prec": 39
     }
   ],
@@ -441,7 +441,7 @@
       "end": "2025-06",
       "months": 12,
       "peak": 1,
-      "counties": 78
+      "counties": 77
     },
     {
       "state": "MN",
@@ -513,7 +513,7 @@
       "end": "1996-05",
       "months": 6,
       "peak": 0.57,
-      "counties": 93
+      "counties": 95
     },
     {
       "state": "NH",
