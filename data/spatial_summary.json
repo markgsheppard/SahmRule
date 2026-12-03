@@ -1,21 +1,21 @@
 {
   "data_from": "1990-01",
-  "data_to": "2026-09",
+  "data_to": "2026-10",
   "signals_from": "1993-01",
   "counties": 3136,
-  "valid": 2822,
+  "valid": 2821,
   "excluded": 313,
-  "signals": 27978,
-  "real": 9982,
+  "signals": 28074,
+  "real": 9976,
   "precision": 36,
   "raw_precision": 29,
-  "caught_all": 2444,
+  "caught_all": 2445,
   "bellwethers": 22,
   "bw_lead": -2.5,
   "gw_counties": 21,
   "gw_lead": -2.7,
   "gw_prec": 61,
-  "gw_lead_pct": 26,
+  "gw_lead_pct": 27,
   "gw_prec_pct": 91,
   "all_lead": 0.8,
   "all_prec": 40,
@@ -69,13 +69,6 @@
       "lead": 16,
       "prec": 50,
       "n_sig": 12
-    },
-    {
-      "fips": "37177",
-      "name": "Tyrrell, NC",
-      "lead": 16.3,
-      "prec": 35,
-      "n_sig": 26
     }
   ],
   "seasonal": [
@@ -89,28 +82,28 @@
     }
   ],
   "amp_ratio": 2.3,
-  "amp_top": ["Skagway, AK", "Mackinac, MI", "Cheboygan, MI"],
+  "amp_top": ["Mackinac, MI", "Skagway, AK", "Cheboygan, MI"],
   "share_2024_max": 55,
   "share_2024_month": "2024-11",
   "lead_bins": [
     {
       "bin": "late",
-      "counties": 787,
+      "counties": 790,
       "prec": 42
     },
     {
       "bin": "on time",
-      "counties": 789,
+      "counties": 790,
       "prec": 44
     },
     {
       "bin": "early",
-      "counties": 527,
+      "counties": 525,
       "prec": 41
     },
     {
       "bin": "very early",
-      "counties": 341,
+      "counties": 340,
       "prec": 39
     }
   ],
@@ -118,8 +111,8 @@
     {
       "state": "AK",
       "start": "1993-06",
-      "end": "1994-04",
-      "months": 11,
+      "end": "1994-05",
+      "months": 12,
       "peak": 0.64,
       "counties": 25
     },
@@ -133,9 +126,9 @@
     },
     {
       "state": "AK",
-      "start": "1998-12",
+      "start": "1998-09",
       "end": "1999-08",
-      "months": 9,
+      "months": 12,
       "peak": 0.68,
       "counties": 25
     },
@@ -198,8 +191,8 @@
     {
       "state": "AZ",
       "start": "2024-11",
-      "end": "2026-08",
-      "months": 22,
+      "end": "2026-10",
+      "months": 24,
       "peak": 0.87,
       "counties": 15
     },
@@ -224,7 +217,7 @@
       "start": "1996-02",
       "end": "1996-07",
       "months": 6,
-      "peak": 0.61,
+      "peak": 0.6,
       "counties": 62
     },
     {
@@ -301,19 +294,11 @@
     },
     {
       "state": "GA",
-      "start": "1995-09",
-      "end": "1996-02",
-      "months": 6,
-      "peak": 0.54,
-      "counties": 150
-    },
-    {
-      "state": "GA",
       "start": "2004-11",
       "end": "2005-08",
       "months": 10,
-      "peak": 0.86,
-      "counties": 150
+      "peak": 0.87,
+      "counties": 149
     },
     {
       "state": "HI",
@@ -384,7 +369,7 @@
       "start": "2023-11",
       "end": "2025-01",
       "months": 15,
-      "peak": 0.79,
+      "peak": 0.77,
       "counties": 82
     },
     {
@@ -441,7 +426,7 @@
       "end": "2025-06",
       "months": 12,
       "peak": 1,
-      "counties": 77
+      "counties": 78
     },
     {
       "state": "MN",
@@ -552,14 +537,14 @@
       "start": "1995-11",
       "end": "1996-11",
       "months": 13,
-      "peak": 0.87,
+      "peak": 0.9,
       "counties": 31
     },
     {
       "state": "NM",
       "start": "2026-01",
-      "end": "2026-09",
-      "months": 9,
+      "end": "2026-08",
+      "months": 8,
       "peak": 0.87,
       "counties": 31
     },
@@ -598,8 +583,8 @@
     {
       "state": "OK",
       "start": "2025-11",
-      "end": "2026-09",
-      "months": 11,
+      "end": "2026-10",
+      "months": 12,
       "peak": 0.97,
       "counties": 75
     },
@@ -678,8 +663,8 @@
     {
       "state": "UT",
       "start": "1998-05",
-      "end": "1998-11",
-      "months": 7,
+      "end": "1998-12",
+      "months": 8,
       "peak": 0.72,
       "counties": 29
     },
