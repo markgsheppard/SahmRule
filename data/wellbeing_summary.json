@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-07",
-  "data_month": "2026-10",
-  "text": "Nothing in the latest data suggests a downturn is starting. The Sahm Rule, the U-6 Modified Sahm Rule and the Michez Rule all read zero, and only construction and information are still showing signs of weakness. Recently, the share of indicators signaling a recession peaked in November 2024, when 27 of 57 were signaling. The longest-running alarms were among teenagers, young adults, the poorest families and Black workers, and in mining, agriculture, information and hospitality.",
+  "updated": "2026-12-04",
+  "data_month": "2026-11",
+  "text": "Nothing in the latest data suggests a downturn is starting. The Sahm Rule, the U-6 Modified Sahm Rule and the Michez Rule all read zero, and only construction, transportation and information are still showing signs of weakness. Recently, the share of indicators signaling a recession peaked in December 2024, when 26 of 57 were signaling. The longest-running alarms were among teenagers, young adults, the poorest families and Black workers, and in mining, agriculture, information and hospitality.",
   "source": "template",
   "checks": "not written: no ANTHROPIC_API_KEY in the environment",
-  "facts_key": "2026-10|Constr,Info|0|0|0.02|2024-11|27|A16:20,A20:15,A25:7,A35:4,A45:0,A55:0,A65:0,Agri:16,Asian:8,BA:0,Black:13,Constr:12,D1:15,D10:0,D2:5,D3:10,D4:8,D5:3,D6:0,D7:0,D8:0,D9:0,EdHealth:5,Fin:0,Foreign:4,Gov:8,HS:0,Hispanic:1,Info:15,LTHS:5,Leisure:13,Manuf:4,Men:0,Mgmt:0,Midwest:3,Mining:18,NatRes:6,Native:0,Northeast:3,OthServ:7,Prod:2,Prof:0,SC:0,Sales:5,Serv:7,South:0,Trade:11,Transp:6,U1:0,U2:0,U3:0,U4:0,U5:0,U6:9,West:5,White:0,Women:2"
+  "facts_key": "2026-11|Constr,Info,Transp|-0.03|0|0|2024-12|26|A16:19,A20:14,A25:7,A35:3,A45:0,A55:0,A65:0,Agri:15,Asian:7,BA:0,Black:12,Constr:11,D1:14,D10:0,D2:4,D3:9,D4:7,D5:3,D6:0,D7:0,D8:0,D9:0,EdHealth:4,Fin:0,Foreign:3,Gov:8,HS:0,Hispanic:0,Info:15,LTHS:4,Leisure:12,Manuf:3,Men:0,Mgmt:0,Midwest:2,Mining:17,NatRes:5,Native:0,Northeast:3,OthServ:6,Prod:1,Prof:0,SC:0,Sales:4,Serv:6,South:0,Trade:10,Transp:7,U1:0,U2:0,U3:0,U4:0,U5:0,U6:8,West:4,White:0,Women:1"
 }
