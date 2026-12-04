@@ -3,13 +3,13 @@
   "data_to": "2026-10",
   "signals_from": "1993-01",
   "counties": 3136,
-  "valid": 2821,
+  "valid": 2822,
   "excluded": 313,
-  "signals": 28074,
-  "real": 9976,
+  "signals": 28081,
+  "real": 9980,
   "precision": 36,
   "raw_precision": 29,
-  "caught_all": 2445,
+  "caught_all": 2446,
   "bellwethers": 22,
   "bw_lead": -2.5,
   "gw_counties": 21,
@@ -93,7 +93,7 @@
     },
     {
       "bin": "on time",
-      "counties": 790,
+      "counties": 791,
       "prec": 44
     },
     {
@@ -294,11 +294,19 @@
     },
     {
       "state": "GA",
+      "start": "1995-09",
+      "end": "1996-02",
+      "months": 6,
+      "peak": 0.54,
+      "counties": 150
+    },
+    {
+      "state": "GA",
       "start": "2004-11",
       "end": "2005-08",
       "months": 10,
-      "peak": 0.87,
-      "counties": 149
+      "peak": 0.86,
+      "counties": 150
     },
     {
       "state": "HI",
@@ -586,7 +594,7 @@
       "end": "2026-10",
       "months": 12,
       "peak": 0.97,
-      "counties": 75
+      "counties": 74
     },
     {
       "state": "OR",
