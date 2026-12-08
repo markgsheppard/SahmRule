@@ -5,7 +5,7 @@
   "counties": 3136,
   "valid": 2822,
   "excluded": 313,
-  "signals": 28081,
+  "signals": 28084,
   "real": 9980,
   "precision": 36,
   "raw_precision": 29,
@@ -93,7 +93,7 @@
     },
     {
       "bin": "on time",
-      "counties": 791,
+      "counties": 790,
       "prec": 44
     },
     {
@@ -103,7 +103,7 @@
     },
     {
       "bin": "very early",
-      "counties": 340,
+      "counties": 341,
       "prec": 39
     }
   ],
@@ -153,8 +153,8 @@
       "start": "2024-02",
       "end": "2024-08",
       "months": 7,
-      "peak": 0.73,
-      "counties": 62
+      "peak": 0.72,
+      "counties": 61
     },
     {
       "state": "AR",
@@ -594,7 +594,7 @@
       "end": "2026-10",
       "months": 12,
       "peak": 0.97,
-      "counties": 74
+      "counties": 75
     },
     {
       "state": "OR",
