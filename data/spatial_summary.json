@@ -3,19 +3,19 @@
   "data_to": "2026-10",
   "signals_from": "1993-01",
   "counties": 3136,
-  "valid": 2822,
+  "valid": 2821,
   "excluded": 313,
-  "signals": 28084,
-  "real": 9980,
+  "signals": 28074,
+  "real": 9978,
   "precision": 36,
   "raw_precision": 29,
-  "caught_all": 2446,
+  "caught_all": 2445,
   "bellwethers": 22,
   "bw_lead": -2.5,
   "gw_counties": 21,
   "gw_lead": -2.7,
   "gw_prec": 61,
-  "gw_lead_pct": 27,
+  "gw_lead_pct": 26,
   "gw_prec_pct": 91,
   "all_lead": 0.8,
   "all_prec": 40,
@@ -88,7 +88,7 @@
   "lead_bins": [
     {
       "bin": "late",
-      "counties": 790,
+      "counties": 789,
       "prec": 42
     },
     {
@@ -153,8 +153,8 @@
       "start": "2024-02",
       "end": "2024-08",
       "months": 7,
-      "peak": 0.72,
-      "counties": 61
+      "peak": 0.73,
+      "counties": 62
     },
     {
       "state": "AR",
@@ -601,8 +601,8 @@
       "start": "1996-01",
       "end": "1997-07",
       "months": 19,
-      "peak": 0.92,
-      "counties": 36
+      "peak": 0.91,
+      "counties": 34
     },
     {
       "state": "OR",
@@ -610,7 +610,7 @@
       "end": "2026-02",
       "months": 18,
       "peak": 1,
-      "counties": 36
+      "counties": 34
     },
     {
       "state": "RI",
