@@ -3,13 +3,13 @@
   "data_to": "2026-10",
   "signals_from": "1993-01",
   "counties": 3136,
-  "valid": 2821,
+  "valid": 2822,
   "excluded": 313,
-  "signals": 28074,
-  "real": 9978,
+  "signals": 28084,
+  "real": 9981,
   "precision": 36,
   "raw_precision": 29,
-  "caught_all": 2445,
+  "caught_all": 2446,
   "bellwethers": 22,
   "bw_lead": -2.5,
   "gw_counties": 21,
@@ -93,7 +93,7 @@
     },
     {
       "bin": "on time",
-      "counties": 790,
+      "counties": 791,
       "prec": 44
     },
     {
@@ -602,7 +602,7 @@
       "end": "1997-07",
       "months": 19,
       "peak": 0.91,
-      "counties": 34
+      "counties": 35
     },
     {
       "state": "OR",
@@ -610,7 +610,7 @@
       "end": "2026-02",
       "months": 18,
       "peak": 1,
-      "counties": 34
+      "counties": 35
     },
     {
       "state": "RI",
