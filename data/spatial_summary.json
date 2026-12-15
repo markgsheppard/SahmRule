@@ -5,7 +5,7 @@
   "counties": 3136,
   "valid": 2822,
   "excluded": 313,
-  "signals": 28084,
+  "signals": 28087,
   "real": 9981,
   "precision": 36,
   "raw_precision": 29,
@@ -202,15 +202,7 @@
       "end": "2024-04",
       "months": 11,
       "peak": 0.94,
-      "counties": 54
-    },
-    {
-      "state": "CA",
-      "start": "2024-07",
-      "end": "2024-12",
-      "months": 6,
-      "peak": 0.63,
-      "counties": 54
+      "counties": 53
     },
     {
       "state": "CO",
@@ -601,8 +593,8 @@
       "start": "1996-01",
       "end": "1997-07",
       "months": 19,
-      "peak": 0.91,
-      "counties": 35
+      "peak": 0.92,
+      "counties": 36
     },
     {
       "state": "OR",
@@ -610,7 +602,7 @@
       "end": "2026-02",
       "months": 18,
       "peak": 1,
-      "counties": 35
+      "counties": 36
     },
     {
       "state": "RI",
